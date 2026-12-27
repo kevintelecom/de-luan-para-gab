@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17688f">
+  <meta name="description" content="Um jardim que floresce a cada toque, feito com carinho para Gab.">
+  <title>Um jardim pra Gab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <div class="glow glow--one" aria-hidden="true"></div>
+    <div class="glow glow--two" aria-hidden="true"></div>
+
+    <header class="intro">
+      <p class="eyebrow">um presente feito com carinho</p>
+      <h1>Gab, plantei um jardim <em>pra você</em></h1>
+      <p id="msg" class="message" aria-live="polite" aria-atomic="true">Toque no jardim e veja a primeira rosa nascer.</p>
+      <p id="hint" class="hint">cada toque faz nascer uma nova rosa</p>
+      <p id="contador" class="counter" aria-live="polite">nenhuma rosa floresceu ainda</p>
+    </header>
+
+    <button id="jardim" class="garden-button" type="button" aria-label="Plantar a primeira rosa">
+      <svg id="garden" viewBox="0 0 400 300" role="img" aria-label="Jardim que ganha uma nova rosa a cada toque" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#65a978" />
+            <stop offset="1" stop-color="#1d6047" />
+          </linearGradient>
+          <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffbdcc" />
+            <stop offset="1" stop-color="#d94e78" />
+          </linearGradient>
+        </defs>
+        <g class="clouds" fill="#fff4e9" aria-hidden="true">
+          <path d="M18 73c-1-10 8-17 18-14 4-13 22-15 29-3 13-2 20 13 12 22H25c-4 0-7-2-7-5Z" />
+          <path d="M293 48c0-9 9-15 17-11 5-12 22-13 28-1 12-2 19 11 12 19h-49c-5 0-8-3-8-7Z" />
+        </g>
+        <path d="M-30 230c78-42 121-22 174-7 64-38 110-12 147-2 44-27 82-16 139 7v90H-30Z" fill="url(#hill)" />
+        <path d="M-20 267c90-23 171-12 225-2 76-16 144-8 215 5v40H-20Z" fill="#194f3d" opacity=".65" />
+        <g id="flores"></g>
+      </svg>
+    </button>
+
+    <footer id="ass" class="signature"><span>Com carinho, Luan</span></footer>
+    <p class="restart-note">feito especialmente pra você ✿</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
